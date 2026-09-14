@@ -8,24 +8,10 @@ class Rectangle
         length = l;
         breadth = b;
     }
-}
-public class Area
-{
-    // Method that receives a Rectangle object
-    static void calculateArea(Rectangle r)
-    {
-        int area = r.length * r.breadth;
-        System.out.println("Area = " + area);
+    int area(){
+        return length * breadth;
     }
-
-    public static void main(String[] args)
-    {
-        // EXPLICIT PASSING
-        Rectangle r1 = new Rectangle(10, 5);
-        calculateArea(r1);
-
-
-        // IMPLICIT / DIRECT PASSING
-        calculateArea(new Rectangle(14, 5));
+    Rectangle Large(Rectangle r1){
+        return r1.area() > area() ? r1 : this;
     }
 }

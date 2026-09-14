@@ -1,30 +1,27 @@
-import java.util.Scanner;
+// WAP to List All Armstrong Numbers from 100 to 1000.
 
-public class ArmstrongRange {
-    public static void main(String[] args) {
+class ArmstrongRange
+{
+    public static void main(String[] args)
+    {
+        System.out.println("Armstrong numbers from 100 to 1000:");
 
-        Scanner sc = new Scanner(System.in);
-
-        System.out.print("Enter the value of n: ");
-        int n = sc.nextInt();
-
-        System.out.println("Armstrong numbers from 0 to " + n + " are:");
-
-        for (int i = 0; i <= n; i++) {
-            int temp = i;
+        for(int num = 100; num <= 1000; num++)
+        {
+            int n = num;
             int sum = 0;
 
-            while (temp > 0) {
-                int digit = temp % 10;
-                sum = sum + (digit * digit * digit);
-                temp = temp / 10;
+            while(n > 0)
+            {
+                int digit = n % 10;
+                sum = sum + digit * digit * digit;
+                n = n / 10;
             }
 
-            if (sum == i) {
-                System.out.print(i + " ");
+            if(sum == num)
+            {
+                System.out.println(num);
             }
         }
-
-        sc.close();
     }
 }
