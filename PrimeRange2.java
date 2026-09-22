@@ -1,6 +1,6 @@
 // WAP to List All Prime Numbers from 10 to 100
 
-class PrimeRange
+class PrimeRange2
 {
     public static void main(String[] args)
     {

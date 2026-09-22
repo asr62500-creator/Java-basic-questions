@@ -3,12 +3,8 @@ class Wrapper
     public static void main(String[] args)
     {
         int a = 10;
-
-        // Autoboxing
-        Integer b = a;
-
-        // Auto-unboxing
-        int c = b;
+        Integer b = a;// Autoboxing
+        int c = b; // Auto-unboxing
 
         System.out.println("Primitive value = " + a);
         System.out.println("Wrapper value = " + b);
@@ -18,5 +14,10 @@ class Wrapper
         int d = Integer.parseInt("100");
 
         System.out.println("Converted value = " + d);
+
+
+        // String name = "Alice";
+        // System.out.println(name.getClass());
+        
     }
 }

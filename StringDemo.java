@@ -11,4 +11,4 @@ class StringDemo
         System.out.println("Lowercase = " + str.toLowerCase());
         System.out.println("Substring = " + str.substring(0, 4));
     }
-}
+} 
