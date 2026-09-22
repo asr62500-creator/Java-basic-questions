@@ -16,6 +16,7 @@ public class EvenOdd {
             if (n%2!=0){
                 System.out.print(n + " ");
             }
+        sc.close();
         }
     }
     

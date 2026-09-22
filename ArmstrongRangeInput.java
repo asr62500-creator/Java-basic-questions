@@ -29,5 +29,6 @@ class ArmstrongRangeInput
                 System.out.println(num);
             }
         }
+        sc.close();
     }
 }

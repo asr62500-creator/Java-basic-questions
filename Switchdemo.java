@@ -20,5 +20,6 @@ public class Switchdemo {
             default:
                 System.out.println("Invalid Button");
         }
+        sc.close();
     }
 }

@@ -9,5 +9,6 @@ public class SumOf{
             sum+=i;
         }
     System.out.println("Sum of first " + n + " natural numbers is: " + sum);
+    sc.close();
     }
 }
